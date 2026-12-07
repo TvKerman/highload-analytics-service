@@ -51,7 +51,7 @@ docs/images/            Схема архитектуры сервиса
 go fmt ./...
 go vet ./...
 go test ./...
-go test -race ./...  # в Linux с установленным GCC
+go test -race ./...  # нужен установленный GCC
 mkdir -p artifacts/quality
 go run ./cmd/qualitycheck -output artifacts/quality/synthetic.json
 python3 scripts/render_dashboard_configmaps.py
@@ -168,13 +168,10 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r load/requirements.txt
 
-# 500 RPS, 5 минут, smoke-тест через port-forward
 TARGET_HOST=http://localhost:8080 LOAD_LABEL=500rps ./scripts/run-load-test.sh 500 300
 
-# Основной тест: 1000 RPS, 5 минут, через Ingress
 TARGET_HOST=http://highload.local:32615 LOAD_LABEL=1000rps-ingress ./scripts/run-load-test.sh 1000 300
 
-# Дополнительный тест: 1500 RPS, 5 минут, через Ingress
 TARGET_HOST=http://highload.local:32615 LOAD_LABEL=1500rps-ingress ./scripts/run-load-test.sh 1500 300
 ```
 
@@ -182,6 +179,6 @@ TARGET_HOST=http://highload.local:32615 LOAD_LABEL=1500rps-ingress ./scripts/run
 
 ## Методика аналитики
 
-Для предыдущего полного окна из `N=50` значений вычисляются среднее `μ` и population standard deviation `σ`. Для нового значения `x`: `z = |x-μ|/σ`; событие аномально при `z > 2`. Текущее событие добавляется в окно только после классификации. При нулевой дисперсии любое отличие от константного базового окна считается аномалией, а z-score ограничивается конечным числом для корректного JSON.
+Для предыдущего полного окна из `N=50` значений вычисляются среднее `μ` и `population standard deviation` `σ`. Для нового значения `x`: `z = |x-μ|/σ`; событие аномально при `z > 2`. Текущее событие добавляется в окно только после классификации. При нулевой дисперсии любое отличие от константного базового окна считается аномалией, а `z-score` ограничивается конечным числом для корректного JSON.
 
-Прогнозом является среднее предыдущего окна. Forecast accuracy в синтетическом тесте рассчитывается как среднее `100 * max(0, 1 - |prediction-actual|/actual)` для неаномальных событий после прогрева. Detection accuracy равна `(TP+TN)/all`, а false positive rate — `FP/(FP+TN)`. Precision, recall и confusion matrix также сохраняются, чтобы не смешивать разные определения «точности».
+Прогнозом является среднее предыдущего окна. `Forecast accuracy` в синтетическом тесте рассчитывается как среднее `100 * max(0, 1 - |prediction-actual|/actual)` для неаномальных событий после прогрева. `Detection accuracy` равна `(TP+TN)/all`, а `false positive rate` — `FP/(FP+TN)`. Precision, recall и confusion matrix также сохраняются, чтобы не смешивать разные определения «точности».
