@@ -1,0 +1,12 @@
+[2026-12-05 16:12:48,031] grigory-VirtualBox/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-05 16:12:48,031] grigory-VirtualBox/INFO/locust.runners: Shape test starting.
+[2026-12-05 16:12:48,047] grigory-VirtualBox/INFO/locust.runners: Shape worker starting
+[2026-12-05 16:12:48,048] grigory-VirtualBox/INFO/locust.runners: Shape test updating to 1500 users at 200.00 spawn rate
+[2026-12-05 16:12:48,049] grigory-VirtualBox/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-12-05 16:12:48,049] grigory-VirtualBox/INFO/locust.runners: Ramping to 1500 users at a rate of 200.00 per second
+[2026-12-05 16:12:55,528] grigory-VirtualBox/INFO/locust.runners: All users spawned: {"MetricUser": 1500} (1500 total users)
+[2026-12-05 16:13:08,089] grigory-VirtualBox/WARNING/root: CPU usage above 90%! This may constrain your throughput and may even give inconsistent response time measurements! See https://docs.locust.io/en/stable/running-distributed.html for how to distribute the load over multiple CPU cores or machines
+[2026-12-05 16:17:48,999] grigory-VirtualBox/INFO/locust.runners: Shape test stopping
+[2026-12-05 16:17:50,791] grigory-VirtualBox/WARNING/locust.runners: CPU usage was too high at some point during the test! See https://docs.locust.io/en/stable/running-distributed.html for how to distribute the load over multiple CPU cores or machines
+[2026-12-05 16:17:50,791] grigory-VirtualBox/INFO/locust.main: Shape test completed, shutting down
+[2026-12-05 16:17:50,819] grigory-VirtualBox/INFO/locust.main: Shutting down (exit code 0)

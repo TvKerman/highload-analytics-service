@@ -1,0 +1,11 @@
+.git
+.gitignore
+.tools
+bin
+artifacts
+docs
+deploy
+load
+*.md
+*.prof
+.env

@@ -1,0 +1,5 @@
+started_utc=2026-12-05T12:14:30Z
+target_host=http://localhost:8080
+target_rps=500
+duration_seconds=300
+injected_anomaly_rate=0.02

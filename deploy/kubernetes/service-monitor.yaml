@@ -1,0 +1,20 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: highload-service
+  namespace: highload
+  labels:
+    app.kubernetes.io/name: highload-service
+    release: monitoring
+spec:
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: highload-service
+  namespaceSelector:
+    matchNames:
+      - highload
+  endpoints:
+    - port: http
+      path: /metrics
+      interval: 5s
+      scrapeTimeout: 3s

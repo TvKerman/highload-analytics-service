@@ -1,0 +1,478 @@
+
+=== 2026-12-05T13:12:47Z ===
+NAME               REFERENCE                     TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 4%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               10m    10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (7m41s ago)   8m4s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:12:53Z ===
+NAME               REFERENCE                     TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 4%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               10m    10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (7m46s ago)   8m9s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:12:58Z ===
+NAME               REFERENCE                     TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 4%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               10m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (7m51s ago)   8m14s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:13:03Z ===
+NAME               REFERENCE                     TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 4%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               10m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (7m56s ago)   8m19s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:13:08Z ===
+NAME               REFERENCE                     TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 4%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS       AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0              10m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (8m1s ago)   8m24s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:13:13Z ===
+NAME               REFERENCE                     TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 4%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS       AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0              10m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (8m7s ago)   8m30s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:13:19Z ===
+NAME               REFERENCE                     TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 4%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               10m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (8m12s ago)   8m35s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:13:24Z ===
+NAME               REFERENCE                     TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 4%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               10m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (8m17s ago)   8m40s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:13:29Z ===
+NAME               REFERENCE                     TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 39%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               10m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (8m23s ago)   8m46s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:13:35Z ===
+NAME               REFERENCE                     TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 39%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               10m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (8m28s ago)   8m51s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:13:40Z ===
+NAME               REFERENCE                     TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 39%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               11m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (8m33s ago)   8m56s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:13:45Z ===
+NAME               REFERENCE                     TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 39%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               11m    10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (8m38s ago)   9m1s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:13:50Z ===
+NAME               REFERENCE                     TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 39%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               11m    10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (8m43s ago)   9m6s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:13:55Z ===
+NAME               REFERENCE                     TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 39%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               11m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (8m49s ago)   9m12s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:14:01Z ===
+NAME               REFERENCE                     TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 39%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               11m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (8m54s ago)   9m17s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:14:06Z ===
+NAME               REFERENCE                     TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 39%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               11m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (8m59s ago)   9m22s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:14:11Z ===
+NAME               REFERENCE                     TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 39%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS       AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0              11m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (9m4s ago)   9m27s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:14:16Z ===
+NAME               REFERENCE                     TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 39%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS       AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0              11m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (9m9s ago)   9m32s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:14:21Z ===
+NAME               REFERENCE                     TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 39%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               11m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (9m15s ago)   9m38s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:14:27Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 113%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               11m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (9m20s ago)   9m43s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:14:32Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 113%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               11m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (9m25s ago)   9m48s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:14:37Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 113%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               12m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (9m30s ago)   9m53s   10.244.0.19   minikube   <none>           <none>
+
+=== 2026-12-05T13:14:43Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 113%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     Running   0               2s      10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               12m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (9m36s ago)   9m59s   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     Running   0               2s      10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:14:48Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 113%/70%   2         5         2          21h
+NAME                                READY   STATUS    RESTARTS        AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     Running   1 (3s ago)      7s    10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               12m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (9m41s ago)   10m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     Running   1 (4s ago)      7s    10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:14:53Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 113%/70%   2         5         2          21h
+NAME                                READY   STATUS             RESTARTS        AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   1 (5s ago)      12s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0               12m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (9m46s ago)   10m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   1 (5s ago)      12s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:14:58Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 113%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS        AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   1 (11s ago)     18s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0               12m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (9m52s ago)   10m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   1 (11s ago)     18s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:15:04Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 113%/70%   2         5         4          21h
+NAME                                READY   STATUS    RESTARTS        AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     Error     2 (16s ago)     23s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0               12m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (9m57s ago)   10m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     Error     2 (16s ago)     23s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:15:09Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 113%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   2 (7s ago)    28s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             12m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (10m ago)   10m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   2 (6s ago)    28s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:15:14Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 113%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   2 (12s ago)   33s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             12m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (10m ago)   10m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   2 (11s ago)   33s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:15:19Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 113%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   2 (17s ago)   38s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             12m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (10m ago)   10m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   2 (16s ago)   38s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:15:24Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 113%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     Running            3 (22s ago)   43s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             12m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (10m ago)   10m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   2 (21s ago)   43s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:15:29Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   3 (4s ago)    49s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             12m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (10m ago)   10m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     Running            3 (27s ago)   49s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:15:35Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   3 (9s ago)    54s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             12m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (10m ago)   10m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   3 (5s ago)    54s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:15:40Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   3 (14s ago)   59s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             13m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (10m ago)   10m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   3 (10s ago)   59s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:15:45Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   3 (19s ago)   64s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             13m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (10m ago)   11m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   3 (15s ago)   64s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:15:50Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   3 (25s ago)   70s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             13m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (10m ago)   11m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   3 (21s ago)   70s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:15:56Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   3 (30s ago)   75s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             13m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (10m ago)   11m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   3 (26s ago)   75s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:16:01Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   3 (35s ago)   80s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             13m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (10m ago)   11m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   3 (31s ago)   80s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:16:06Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   3 (40s ago)   85s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             13m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (10m ago)   11m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   3 (36s ago)   85s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:16:11Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   3 (46s ago)   91s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             13m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (11m ago)   11m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   3 (42s ago)   91s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:16:17Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS    RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     Running   4 (51s ago)   96s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running   0             13m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running   2 (11m ago)   11m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     Running   4 (47s ago)   96s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:16:22Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (6s ago)    102s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             13m    10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (11m ago)   11m    10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (6s ago)    102s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:16:28Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (11s ago)   107s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             13m    10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (11m ago)   11m    10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (11s ago)   107s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:16:33Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (16s ago)   112s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             13m    10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (11m ago)   11m    10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (16s ago)   112s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:16:38Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (21s ago)   117s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             14m    10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (11m ago)   11m    10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (21s ago)   117s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:16:43Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (27s ago)   2m3s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             14m    10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (11m ago)   12m    10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (27s ago)   2m3s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:16:49Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (32s ago)   2m8s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             14m    10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (11m ago)   12m    10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (32s ago)   2m8s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:16:54Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (37s ago)   2m13s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             14m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (11m ago)   12m     10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (37s ago)   2m13s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:16:59Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (42s ago)   2m18s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             14m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (11m ago)   12m     10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (42s ago)   2m18s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:17:04Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (48s ago)   2m24s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             14m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (11m ago)   12m     10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (48s ago)   2m24s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:17:10Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (53s ago)   2m29s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             14m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (12m ago)   12m     10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (53s ago)   2m29s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:17:15Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (58s ago)   2m34s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             14m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (12m ago)   12m     10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (58s ago)   2m34s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:17:20Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (63s ago)   2m39s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             14m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (12m ago)   12m     10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (63s ago)   2m39s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:17:25Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (69s ago)   2m45s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             14m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (12m ago)   12m     10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (69s ago)   2m45s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:17:31Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (74s ago)   2m50s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             14m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (12m ago)   12m     10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (74s ago)   2m50s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:17:36Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (79s ago)   2m55s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             14m     10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (12m ago)   12m     10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     CrashLoopBackOff   4 (79s ago)   2m55s   10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:17:41Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (84s ago)   3m    10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             15m   10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (12m ago)   12m   10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     Running            5 (84s ago)   3m    10.244.0.21   minikube   <none>           <none>
+
+=== 2026-12-05T13:17:46Z ===
+NAME               REFERENCE                     TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+highload-service   Deployment/highload-service   cpu: 130%/70%   2         5         4          21h
+NAME                                READY   STATUS             RESTARTS      AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+highload-service-7f6cd9b5c6-5v6n2   0/1     CrashLoopBackOff   4 (89s ago)   3m5s   10.244.0.20   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-645lv   1/1     Running            0             15m    10.244.0.18   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-dv7cv   1/1     Running            2 (12m ago)   13m    10.244.0.19   minikube   <none>           <none>
+highload-service-7f6cd9b5c6-f44g4   0/1     Error              5 (89s ago)   3m5s   10.244.0.21   minikube   <none>           <none>

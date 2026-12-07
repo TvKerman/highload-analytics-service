@@ -1,0 +1,48 @@
+{
+  "uid": "highload-overview",
+  "title": "Highload — Service overview",
+  "tags": ["highload", "go"],
+  "timezone": "browser",
+  "editable": false,
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "5s",
+  "time": {"from": "now-15m", "to": "now"},
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "Accepted and processed RPS",
+      "gridPos": {"h": 9, "w": 12, "x": 0, "y": 0},
+      "datasource": {"type": "prometheus", "uid": "prometheus"},
+      "fieldConfig": {"defaults": {"unit": "reqps"}, "overrides": []},
+      "targets": [
+        {"refId": "A", "expr": "sum(rate(highload_events_accepted_total[1m]))", "legendFormat": "accepted"},
+        {"refId": "B", "expr": "sum(rate(highload_events_processed_total[1m]))", "legendFormat": "processed"}
+      ]
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Ingest latency",
+      "gridPos": {"h": 9, "w": 12, "x": 12, "y": 0},
+      "datasource": {"type": "prometheus", "uid": "prometheus"},
+      "fieldConfig": {"defaults": {"unit": "s"}, "overrides": []},
+      "targets": [
+        {"refId": "A", "expr": "histogram_quantile(0.95, sum by (le) (rate(highload_http_request_duration_seconds_bucket{route=\"/api/v1/metrics\"}[5m])))", "legendFormat": "p95"},
+        {"refId": "B", "expr": "histogram_quantile(0.99, sum by (le) (rate(highload_http_request_duration_seconds_bucket{route=\"/api/v1/metrics\"}[5m])))", "legendFormat": "p99"}
+      ]
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "HTTP errors per second",
+      "gridPos": {"h": 8, "w": 24, "x": 0, "y": 9},
+      "datasource": {"type": "prometheus", "uid": "prometheus"},
+      "fieldConfig": {"defaults": {"unit": "reqps"}, "overrides": []},
+      "targets": [
+        {"refId": "A", "expr": "sum by (status) (rate(highload_http_requests_total{status=~\"4..|5..\"}[1m]))", "legendFormat": "{{status}}"}
+      ]
+    }
+  ]
+}

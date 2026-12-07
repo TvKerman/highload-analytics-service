@@ -1,0 +1,5 @@
+started_utc=2026-12-05T13:01:14Z
+target_host=http://highload.local:32615
+target_rps=1000
+duration_seconds=300
+injected_anomaly_rate=0.02

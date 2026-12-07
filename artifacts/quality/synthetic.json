@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-03T15:40:11.7093682Z",
+  "seed": 42,
+  "events": 5000,
+  "scored_events": 4950,
+  "window_size": 50,
+  "threshold": 2,
+  "injected_anomaly_rate": 0.02,
+  "true_positive": 113,
+  "true_negative": 4739,
+  "false_positive": 98,
+  "false_negative": 0,
+  "detection_accuracy_pct": 98.02020202020202,
+  "detection_precision_pct": 53.55450236966825,
+  "detection_recall_pct": 100,
+  "false_positive_rate_pct": 2.0260492040520983,
+  "forecast_accuracy_pct": 91.63197093064178,
+  "passed": true
+}

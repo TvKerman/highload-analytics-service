@@ -1,0 +1,1 @@
+{"count":1,"window_size":50,"samples":1,"average_rps":1000,"stddev_rps":0,"average_cpu":55.5,"predicted_rps":0,"prediction_valid":false,"z_score":0,"threshold":2,"is_anomaly":false,"anomaly_count":0,"anomaly_rate":0,"latest":{"timestamp":"2026-12-03T18:00:00Z","cpu":55.5,"rps":1000},"updated_at":"2026-12-03T15:58:14.6226116Z"}

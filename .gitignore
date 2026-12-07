@@ -1,0 +1,29 @@
+# Binaries and local tooling
+bin/
+.tools/
+*.exe
+*.test
+*.prof
+
+# Local environment and editor settings
+.env
+.idea/
+.vscode/
+
+# Runtime data
+redis-data/
+tmp/
+
+# Python load-test cache and virtual environments
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+venv/
+
+# Redundant archives and desktop metadata
+*.tar
+*.tar.gz
+*.iso
+.DS_Store
+Thumbs.db

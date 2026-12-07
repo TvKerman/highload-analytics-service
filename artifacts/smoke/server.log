@@ -1,0 +1,2 @@
+{"time":"2026-12-03T18:58:14.584541+03:00","level":"WARN","msg":"Redis cache is disabled"}
+{"time":"2026-12-03T18:58:14.5949327+03:00","level":"INFO","msg":"HTTP server started","address":"127.0.0.1:18081"}
